@@ -1,0 +1,4 @@
+- insert:
+    - id: local-task-notifications-ru-en
+      name: dsh-task-notifications-ru-en
+      config: {}
